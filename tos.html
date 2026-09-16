@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | rfnsyhmi_workspace</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: rgba(30, 41, 59, 0.75);
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.06) 0%, transparent 50%);
+            color: var(--text-main);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 820px;
+            width: 100%;
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            padding: 45px 40px;
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+            border: 1px solid var(--border-color);
+        }
+
+        .header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 24px;
+            margin-bottom: 30px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            transition: transform 0.2s;
+        }
+
+        .back-link:hover {
+            transform: translateX(-4px);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        .content {
+            line-height: 1.8;
+            font-size: 0.95rem;
+            color: #cbd5e1;
+        }
+
+        .intro {
+            margin-bottom: 25px;
+        }
+
+        .domain-list {
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 22px;
+            margin: 24px 0;
+            list-style: none;
+        }
+
+        .domain-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            word-break: break-all;
+        }
+
+        .domain-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .domain-list i {
+            color: var(--accent-color);
+            font-size: 1rem;
+        }
+
+        .domain-list strong {
+            color: #ffffff;
+            min-width: 150px;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            color: #ffffff;
+            margin-top: 40px;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+        }
+
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 20px;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        ul {
+            margin-left: 22px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .prohibited-list li strong {
+            color: #f43f5e;
+        }
+
+        .contact-box {
+            background: rgba(56, 189, 248, 0.04);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 14px;
+            padding: 24px;
+            margin-top: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+
+        .contact-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-item i {
+            color: var(--accent-color);
+            width: 22px;
+            text-align: center;
+        }
+
+        .contact-item a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 45px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <a href="index.html" class="back-link">
+                <i class="fa-solid fa-arrow-left"></i> Back to Workspace
+            </a>
+            <h1>Terms of Service</h1>
+            <div class="last-updated">Last Updated: August 30, 2026</div>
+        </div>
+
+        <div class="content">
+            <p class="intro">
+                Welcome to <strong>rfnsyhmi's Workspace</strong> ("we," "our," or "us"). These Terms of Service ("Terms") govern your access to and use of our private infrastructure, including:[cite: 3]
+            </p>
+
+            <ul class="domain-list">
+                <li>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <strong>Zero Trust Portal:</strong> 
+                    <span>rfnsyhmi-workspace.cloudflareaccess.com</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-globe"></i>
+                    <strong>Primary Domain:</strong> 
+                    <span>rfnsyhmi.dpdns.org</span>
+                </li>
+                <li>
+                    <i class="fa-solid fa-server"></i>
+                    <strong>Workspace Domain:</strong> 
+                    <span>rfnsyhmiworkspace.jp.larksuite.com</span>
+                </li>
+            </ul>
+
+            <p>By requesting or accessing these services, you agree to be bound by these Terms.</p>
+
+            <h2>1. Scope & Access Eligibility</h2>
+            <p>
+                <strong>Internal Use Only:</strong> This platform, its connected domains, tools, and environments are private laboratory environments operated strictly for authorized internal users, designated team members, and invited collaborators. Public or unauthorized third-party access is prohibited.
+            </p>
+            <p>
+                <strong>Age Requirement:</strong> You must be at least 13 years old to access or use these environments.
+            </p>
+
+            <h2>2. Prohibited Conduct</h2>
+            <p>You agree to use the workspace and connected networks strictly for authorized, lawful purposes. You are explicitly prohibited from engaging in any of the following activities:</p>
+            <ul class="prohibited-list">
+                <li>
+                    <strong>Unauthorized Network Scanning:</strong> Performing unauthorized vulnerability assessments, port scanning, network mapping, or penetration testing against any connected IP, host, or sub-domain without explicit permission.
+                </li>
+                <li>
+                    <strong>Automated Scraping:</strong> Using bots, scrapers, crawlers, or automated tools to harvest data, configurations, or content from our portals or hosted applications.
+                </li>
+                <li>
+                    <strong>Hosting Commercial Services:</strong> Operating, hosting, or reselling commercial applications, storefronts, or revenue-generating services on this infrastructure.
+                </li>
+                <li>
+                    <strong>Unauthorized File Sharing & Illegal Streaming:</strong> Distributing copyrighted material, hosting file-sharing/torrent nodes, or streaming media without authorization or in violation of applicable laws.
+                </li>
+                <li>
+                    <strong>Security Subversion:</strong> Attempting to bypass, manipulate, or compromise the Cloudflare Zero Trust perimeter, authentication workflows, or underlying server configurations.
+                </li>
+            </ul>
+
+            <h2>3. Access Revocation & Account Termination</h2>
+            <p>We reserve the right to immediately terminate, suspend, or revoke your access privileges (via Cloudflare Access, Larksuite, or server-level access rules) without prior notice if:</p>
+            <ul>
+                <li>You breach any provision of these Terms.</li>
+                <li>Unauthorized access attempts or suspicious activity are detected from your account or IP address.</li>
+                <li>Your authorization status as an internal user or collaborator changes.</li>
+            </ul>
+
+            <h2>4. Service Availability & Disclaimers</h2>
+            <p>
+                <strong>Private Lab Environment ("As-Is"):</strong> This infrastructure operates as a private lab and internal development environment. Services are provided on an "AS IS" and "AS AVAILABLE" basis, without warranties of any kind, whether express or implied.
+            </p>
+            <p>
+                <strong>No Uptime SLA:</strong> We make no commitments regarding system availability, uptime, service continuity, or data permanence. Operations may be suspended, modified, or permanently shut down at any time without notice.
+            </p>
+
+            <h2>5. Limitation of Liability</h2>
+            <p>
+                To the maximum extent permitted by applicable law, rfnsyhmi's Workspace and its administrator shall not be liable for any direct, indirect, incidental, or consequential damages resulting from system downtime, loss of data, unauthorized system access, or your reliance on any hosted laboratory application.
+            </p>
+
+            <h2>6. Governing Law & Jurisdiction</h2>
+            <p>
+                These Terms are governed by and construed in accordance with the laws of Malaysia. Any disputes, unauthorized system breaches, or legal matters arising out of or in connection with the use of these computer systems fall under the primary jurisdiction of Malaysian law (including the Computer Crimes Act).
+            </p>
+
+            <h2>7. Contact Information</h2>
+            <p>If you have any questions regarding these Terms or system authorization, contact the administrator directly:</p>
+            
+            <div class="contact-box">
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email: <a href="mailto:rfnsyhmi.principal@rfnsyhmi.dpdns.org">rfnsyhmi.principal@rfnsyhmi.dpdns.org</a></span>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Phone / WhatsApp: <a href="https://wa.me/601157564957" target="_blank" rel="noopener">01157564957</a></span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            &copy; 2026 rfnsyhmi's Workspace. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
